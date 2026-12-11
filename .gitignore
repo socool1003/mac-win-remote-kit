@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+._*
+
+# SSH keys and secrets (never commit these)
+*.key
+*.pem
+id_rsa*
+id_ecdsa*
+id_ed25519*
+*.pub
+authorized_keys
+administrators_authorized_keys
+known_hosts*
+.env
+.env.*
+
+# Editor / OS temp files
+*.bak
+*.bak.*
+*.swp
+Thumbs.db
